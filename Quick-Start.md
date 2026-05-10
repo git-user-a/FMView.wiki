@@ -24,14 +24,14 @@ At startup, the application loads data from the configuration file, which stores
 
 The very first time the application is launched, no configuration file exists, and the user is prompted to enter VistA connection parameters in the **VistA Account List** dialog.
 
-![VistA Account List dialog](VistAAccountList.png)
+![VistA Account List dialog](https://raw.githubusercontent.com/git-user-a/FMView/main/images/VistAAccountList.png)
 
 ### Creating a Connection Record
 
 1. Click the **New** button.
 2. Fill in the connection record fields, replacing the default values:
 
-   ![New connection record](images/VistAAccountListDefault.png)
+   ![New connection record](https://raw.githubusercontent.com/git-user-a/FMView/main/images/VistAAccountListDefault.png)
 
    | Field | Description |
    |-------|-------------|
