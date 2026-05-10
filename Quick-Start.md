@@ -24,7 +24,7 @@ At startup, the application loads data from the configuration file, which stores
 
 The very first time the application is launched, no configuration file exists, and the user is prompted to enter VistA connection parameters in the **VistA Account List** dialog.
 
-![VistA Account List dialog](images/VistAAccountList.png)
+![VistA Account List dialog](VistAAccountList.png)
 
 ### Creating a Connection Record
 
