@@ -9,7 +9,7 @@
 1. Click the **Routine** button on the Account toolbar.
 2. The routine selection dialog opens:
 
-   <img alt="Routine selection dialog" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/RoutineSelect.PNG" />
+   <img alt="Routine selection dialog" src="https://github.com/git-user-a/FMView/main/Images/RoutineSelect.PNG" />
 
 3. Use the alphabet buttons or type to filter by name.
 4. Select the check boxes next to the routines you want to review.
