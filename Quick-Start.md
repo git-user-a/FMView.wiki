@@ -55,7 +55,7 @@ You can create multiple connection records for different VistA servers and switc
 
 If the connection is successful, the toolbar buttons become active:
 
-![Enabled toolbar buttons](/images/ConnectionToolbar.png)
+![Enabled toolbar buttons](https://raw.githubusercontent.com/git-user-a/FMView/main/images/ConnectionToolbar.png)
 
 ### If the Connection Fails
 
