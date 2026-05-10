@@ -16,7 +16,7 @@ The Globals View allows you to browse and explore data in VistA globals. Open it
 
 The default maximum number of rows displayed is 50. Change this using the input field in the top-right corner of the window. Use the load-more buttons to retrieve additional nodes — before the first displayed node or after the last.
 
-![Globals view](images/Global_View.PNG)
+<img alt="Globals view" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/Global_View.PNG" />
 
 > ℹ️ **Note**
 >

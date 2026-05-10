@@ -24,14 +24,14 @@ At startup, the application loads data from the configuration file, which stores
 
 The very first time the application is launched, no configuration file exists, and the user is prompted to enter VistA connection parameters in the **VistA Account List** dialog.
 
-![VistA Account List dialog](images/VistAAccountList.png)
+<img alt="VistA Account List dialog" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/VistAAccountList.png" />
 
 ### Creating a Connection Record
 
 1. Click the **New** button.
 2. Fill in the connection record fields, replacing the default values:
 
-   ![New connection record](images/VistAAccountListDefault.png)
+   <img alt="New connection record" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/VistAAccountListDefault.png" />
 
    | Field | Description |
    |-------|-------------|
@@ -55,15 +55,15 @@ You can create multiple connection records for different VistA servers and switc
 
 If the connection is successful, the toolbar buttons become active:
 
-![Enabled toolbar buttons](/images/ConnectionToolbar.png)
+<img alt="Enabled toolbar buttons" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/ConnectionToolbar.png" />
 
 ### If the Connection Fails
 
 A warning message is displayed and the toolbar buttons are disabled:
 
-![Connection failed warning](images/ConnectionFailed.png)
+<img alt="Connection failed warning" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/ConnectionFailed.png" />
 
-![Disabled toolbar buttons](images/ConnectionFailedToolbar.png)
+<img alt="Disabled toolbar buttons" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/ConnectionFailedToolbar.png" />
 
 Click the **Connect** button to review the connection parameters and try again.
 

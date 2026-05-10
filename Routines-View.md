@@ -9,20 +9,20 @@
 1. Click the **Routine** button on the Account toolbar.
 2. The routine selection dialog opens:
 
-   ![Routine selection dialog](images/RoutineSelect.PNG)
+   <img alt="Routine selection dialog" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/RoutineSelect.PNG" />
 
 3. Use the alphabet buttons or type to filter by name.
 4. Select the check boxes next to the routines you want to review.
 5. Click **OK**. The selected routines are placed in the project items list.
 6. Click a routine name in the list to open the routine viewer:
 
-   ![Routine source viewer](images/Routine_Source.PNG)
+   <img alt="Routine source viewer" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/Routine_Source.PNG" />
 
 ---
 
 ## Source Toolbar
 
-![Source toolbar](images/Source_Toolbar.PNG)
+<img alt="Source toolbar" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/Source_Toolbar.PNG" />
 
 The source toolbar is located at the top-right corner of the window. Most buttons act as toggles that enable or disable specific editor features. Buttons (from left to right):
 
@@ -51,7 +51,7 @@ The source toolbar is located at the top-right corner of the window. Most button
 
 The popup menu allows you to quickly open files, routines, or globals referenced in the source code:
 
-![Routine popup menu](images/Routine_popup.PNG)
+<img alt="Routine popup menu" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/Routine_popup.PNG" />
 
 To open a view for a referenced item, select its name in the source code, right-click to open the popup menu, and select one of the **Find** commands.
 
@@ -63,13 +63,13 @@ Start comparing routines by clicking the **Compare** button (located at the righ
 
 The **Select Data Source** dialog opens to let you choose the account (and routine) to compare against:
 
-![Select data source dialog](images/SelectDataSource.PNG)
+<img alt="Select data source dialog" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/SelectDataSource.PNG" />
 
 The source list includes all accounts currently open in the application. It may also include a reference to the *VIVIAN* location.
 
 To select an account, double-click its name (or select the name and click **OK**). Once an account is selected, it will be used to retrieve the routine source code for comparison. To skip the selection dialog and reuse the last selected account, hold **Shift** while clicking the **Compare** button.
 
-![Compare source view](images/Compare_Source.PNG)
+<img alt="Compare source view" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/Compare_Source.PNG" />
 
 ---
 
@@ -87,7 +87,7 @@ The main menu and toolbar provide access to comparison actions and review option
 
 The source map is aligned to the left side of the comparison grid. It represents the complete routine text and highlights locations where the code differs. The colors used in both the map and the comparison grid can be customized.
 
-![Compare setup](images/Compare_Setup1.PNG)
+<img alt="Compare setup" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/Compare_Setup1.PNG" />
 
 ---
 

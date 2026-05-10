@@ -9,7 +9,7 @@ The RPC Viewer allows users to access, review, edit, and test RPCs.
 1. Click the **RPC** button on the Account toolbar.
 2. The RPC Selection dialog opens, listing RPCs registered in VistA file #8994:
 
-   ![RPC selection dialog](images/RPC_Select.PNG)
+   <img alt="RPC selection dialog" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/RPC_Select.PNG" />
 
 3. Type the beginning of the RPC name, or use the alphabet buttons to navigate.
 4. Select one or more RPCs and click **OK**. The selected RPCs are added to the project items list and the RPC View window opens.
@@ -29,7 +29,7 @@ The RPC View window has four tabs:
 
 Displays RPC registration information from file #8994, plus a list of contexts in which the RPC is included.
 
-![RPC description tab](images/RPC_Description.PNG)
+<img alt="RPC description tab" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/RPC_Description.PNG" />
 
 ---
 
@@ -37,7 +37,7 @@ Displays RPC registration information from file #8994, plus a list of contexts i
 
 Displays the source code of the routine that implements the RPC.
 
-![RPC implementation tab](images/RPC_Implementation.PNG)
+<img alt="RPC implementation tab" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/RPC_Implementation.PNG" />
 
 ---
 
@@ -45,7 +45,7 @@ Displays the source code of the routine that implements the RPC.
 
 Allows you to specify parameters and execute the selected RPC. Results are displayed on this tab and copied to the RPC log.
 
-![RPC execute tab](images/RPC_Execute.PNG)
+<img alt="RPC execute tab" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/RPC_Execute.PNG" />
 
 The initial parameter set is determined from the RPC definition in file #8994. If the definition contains no parameter information, you can add or remove parameters manually.
 

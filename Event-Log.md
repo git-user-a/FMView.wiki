@@ -12,7 +12,7 @@ The Event Log tracks RPC execution and records additional information about appl
 
 To open the Event Log, click the **Event Log** button on the Account toolbar.
 
-![Event log](images/RPC_Log.PNG)
+<img alt="Event log" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/RPC_Log.PNG" />
 
 ## Searching the Log
 
