@@ -29,6 +29,8 @@ The very first time the application is launched, no configuration file exists, a
 ### Creating a Connection Record
 
 1. Click the **New** button.
+<img width="466" height="401" alt="VistAAccountList" src="https://github.com/user-attachments/assets/c7de4e6a-9685-4ba8-ae35-d9cad45e194d" />
+
 2. Fill in the connection record fields, replacing the default values:
 
    ![New connection record](images/VistAAccountListDefault.png)
