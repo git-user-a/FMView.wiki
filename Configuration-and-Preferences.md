@@ -30,7 +30,9 @@ The configuration file may contain Access/Verify codes stored in encrypted forma
 
 Use the **Enter Master Password** dialog to set the password:
 
-<img alt="Master password dialog" src="https://raw.githubusercontent.com/git-user-a/FMView/main/HELP/Images/MasterPassword.PNG" />
+<p align=center>
+<img width="371" height="155" alt="MasterPassword" src="https://github.com/user-attachments/assets/21a921f0-3a46-4de5-8299-8f62da2a4f50" />
+</p>
 
 > ⚠️ **Security Note**
 >
@@ -42,10 +44,13 @@ Use the **Enter Master Password** dialog to set the password:
 
 To open the Preferences dialog, click the Preferences button:
 
-<img alt="Preferences button" src="https://raw.githubusercontent.com/git-user-a/FMView/main/HELP/Images/PreferencesButton.PNG" />
+<p align=center>
+<img width="83" height="46" alt="PreferencesButton" src="https://github.com/user-attachments/assets/988b6e41-5039-4e6e-a540-8d0a044bf663" />
+</p>
 
-<img alt="Preferences dialog" src="https://raw.githubusercontent.com/git-user-a/FMView/main/HELP/Images/Preferences.PNG" />
-
+<p align=center>
+<img width="319" height="554" alt="preferences" src="https://github.com/user-attachments/assets/66cebce4-69f0-401a-ac7e-8b8ac675f73a" />
+</p>
 ### Security
 
 - Set the master password
