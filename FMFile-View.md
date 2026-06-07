@@ -9,7 +9,7 @@
 1. Click the **File** button on the Project toolbar.
 2. The file search dialog opens, listing files registered in VistA file #1:
 
-   <img alt="File search dialog" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/FileSelect.PNG" />
+   <img alt="File search dialog" src="https://raw.githubusercontent.com/git-user-a/FMView/main/HELP/Images/FileSelect.PNG" />
 
 3. Search by file name or number, or use the alphabet buttons to navigate quickly.
 4. Select the check boxes next to the files you want to review.
