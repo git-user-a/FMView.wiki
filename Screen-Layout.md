@@ -12,7 +12,7 @@ The application window consists of three main areas:
 - **Project view** — middle blue rectangle
 - **Project list** — bottom green rectangle
 
-<img alt="Main window layout" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/MainWindowLayout.PNG" />
+<img width="925" align=center height="614" alt="MainWindowLayout" src="https://github.com/user-attachments/assets/2f2ef063-77b3-480c-83c5-2beb5bf057ae" />
 
 ---
 
