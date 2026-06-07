@@ -33,7 +33,7 @@ The very first time the application is launched, no configuration file exists, a
 
 2. Fill in the connection record fields, replacing the default values:
 
-   <img alt="New connection record" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/VistAAccountListDefault.png" />
+<img width="466" height="401" alt="VistAAccountListDefault" src="https://github.com/user-attachments/assets/350aaefb-58cc-4efd-802c-0a171e12c12c" />
 
    | Field | Description |
    |-------|-------------|
