@@ -67,9 +67,9 @@ Every project view includes:
 ## Project List
 
 By default, the project list is displayed at the bottom of the application window:
-
-<img width="922"  align="center"  height="24" alt="ViewerList" src="https://github.com/user-attachments/assets/fd65fa2d-7d36-422c-8057-719d7ced9a05" />
-
+<p align=center>
+<img width="922" height="24" alt="ViewerList" src="https://github.com/user-attachments/assets/fd65fa2d-7d36-422c-8057-719d7ced9a05" />
+</p>
 Each project has a tab associated with its project window. The title of the currently selected project tab is shown in **bold**.
 
 ---
