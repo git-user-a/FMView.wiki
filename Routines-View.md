@@ -7,17 +7,25 @@
 ## Opening the Routines Viewer
 
 1. Click the **Routine** button on the Account toolbar.
-2. The routine selection dialog opens:
+<p align=center>
+<img width="1141" height="42" alt="AccountToolBar" src="https://github.com/user-attachments/assets/2615332b-c7e5-431d-ac3b-a7b79c029614" />
+</P>
 
-   <img alt="Routine selection dialog" src="https://github.com/git-user-a/FMView/main/Images/RoutineSelect.PNG" />
+2. The routine selection dialog opens:
+<p align=center>
+<img width="774" height="478" alt="RoutineSelect" src="https://github.com/user-attachments/assets/0f222b70-8a04-486f-b1f1-4767455a2542" />
+</p>
 
 3. Use the alphabet buttons or type to filter by name.
+
 4. Select the check boxes next to the routines you want to review.
+
 5. Click **OK**. The selected routines are placed in the project items list.
+
 6. Click a routine name in the list to open the routine viewer:
-
-   <img alt="Routine source viewer" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/Routine_Source.PNG" />
-
+<p align=center>
+<img width="794" height="660" alt="Routine_Source" src="https://github.com/user-attachments/assets/522f979c-dab4-441d-b4b9-138105415f3d" />
+</p>
 ---
 
 ## Source Toolbar
