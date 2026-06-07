@@ -41,6 +41,7 @@ It contains the following buttons (from left to right):
 >
 > Hover the mouse pointer over any button to see its tooltip description.
 
+
 ---
 
 ## Project View
@@ -62,6 +63,7 @@ Every project view includes:
 
 ---
 
+
 ## Project List
 
 By default, the project list is displayed at the bottom of the application window:
@@ -71,5 +73,4 @@ By default, the project list is displayed at the bottom of the application windo
 Each project has a tab associated with its project window. The title of the currently selected project tab is shown in **bold**.
 
 ---
-
 [← Quick Start](Quick-Start) | [Home](Home) | [Next: Project View Detail →](Project-View-Detail)
