@@ -20,7 +20,7 @@ The application window consists of three main areas:
 
 The title bar is located at the top-right corner of the application window.
 
-<img alt="Custom title bar" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/CustomTitleBar.png" />
+<img width="473" align="center" height="26" alt="CustomTitleBar" src="https://github.com/user-attachments/assets/6d8bab24-e05a-47dd-8a52-0444590ad776" />
 
 It contains the following buttons (from left to right):
 
@@ -58,7 +58,7 @@ Every project view includes:
 - Data Viewer (green)
 - Status bar (purple)
 
-<img alt="Project view layout" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/DataView.png" />
+<img width="922" align="center" height="565" alt="DataView" src="https://github.com/user-attachments/assets/a8a70f43-8789-4815-9594-9c04bb7e4d5e" />
 
 ---
 
@@ -66,7 +66,7 @@ Every project view includes:
 
 By default, the project list is displayed at the bottom of the application window:
 
-<img alt="Project list" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/ViewerList.png" />
+<img width="922"  align="center"  height="24" alt="ViewerList" src="https://github.com/user-attachments/assets/fd65fa2d-7d36-422c-8057-719d7ced9a05" />
 
 Each project has a tab associated with its project window. The title of the currently selected project tab is shown in **bold**.
 
