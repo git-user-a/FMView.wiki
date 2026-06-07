@@ -5,8 +5,9 @@
 ---
 
 ## Toolbar
-
-<img alt="Project toolbar" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/AccountToolBar.PNG" />
+<p align=center>
+<img width="1141" height="42" alt="AccountToolBar" src="https://github.com/user-attachments/assets/8d7b474c-dd3d-4145-9f4a-b47cad3dda5d" />
+</p>
 
 The toolbar buttons provide quick access to functions that control project tabs:
 
@@ -33,7 +34,9 @@ Each opened viewer is added to the project.
 
 ## Project Items
 
-<img alt="Project items list" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/ItemList.PNG" />
+<p align=center>
+<img width="219" height="185" alt="ItemList" src="https://github.com/user-attachments/assets/bc0255ca-7be2-4cdc-a259-07a0644d0692" />
+</p>
 
 > ⚠️ **Performance Note**
 >
@@ -58,7 +61,9 @@ The Data Viewer displays data for the item selected in the project items list. T
 
 The status bar displays the name of the viewed item, the RPC used to retrieve data, and the connection status.
 
-<img alt="Status bar" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/StatusBar.PNG" />
+<p align=center>
+<img width="921" height="29" alt="StatusBar" src="https://github.com/user-attachments/assets/f47f4c2a-7aa4-44ce-b4f3-621888f6472d" />
+</p>
 
 ---
 
