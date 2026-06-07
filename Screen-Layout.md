@@ -19,9 +19,9 @@ The application window consists of three main areas:
 ## Title Bar
 
 The title bar is located at the top-right corner of the application window.
-
-<img width="473" align=center height="26" alt="CustomTitleBar" src="https://github.com/user-attachments/assets/6d8bab24-e05a-47dd-8a52-0444590ad776" />
-
+<p align=center>
+<img width="473" height="26" alt="CustomTitleBar" src="https://github.com/user-attachments/assets/6d8bab24-e05a-47dd-8a52-0444590ad776" />
+</p>
 It contains the following buttons (from left to right):
 
 - Switch from the title bar to the window main menu
