@@ -24,8 +24,6 @@ At startup, the application loads data from the configuration file, which stores
 
 The very first time the application is launched, no configuration file exists, and the user is prompted to enter VistA connection parameters in the **VistA Account List** dialog.
 
-<img alt="VistA Account List dialog" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/VistAAccountList.png" />
-
 ### Creating a Connection Record
 
 1. Click the **New** button.
@@ -36,6 +34,7 @@ The very first time the application is launched, no configuration file exists, a
 <p align=center>
 <img width="466" height="401" alt="VistAAccountListDefault" src="https://github.com/user-attachments/assets/350aaefb-58cc-4efd-802c-0a171e12c12c" />
 </p>
+
    | Field | Description |
    |-------|-------------|
    | **Caption** | A descriptive name for this connection record. |
