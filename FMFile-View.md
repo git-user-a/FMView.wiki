@@ -6,18 +6,20 @@
 
 ## Selecting Files
 
-1. 1. Click the **File** button on the Project toolbar.
+1. Click the **File** button on the Project toolbar.
 <p align=center>
 <img width="1141" height="42" alt="AccountToolBar" src="https://github.com/user-attachments/assets/a8c3bba5-e93c-4bc3-b49c-5b6dda9c043c" />
 </p>
 
-1. 2. The file search dialog opens, listing files registered in VistA file #1:
+2. The file search dialog opens, listing files registered in VistA file #1:
 <p align=center>
 <img width="767" height="474" alt="FileSelect" src="https://github.com/user-attachments/assets/690f977f-1257-41e7-9f5b-95e918a1df3e" />
 </p>
-1. 3. Search by file name or number, or use the alphabet buttons to navigate quickly.
-1. 4. Select the check boxes next to the files you want to review.
-1. 5. Click **OK**. The selected files are added to the project items list.
+3. Search by file name or number, or use the alphabet buttons to navigate quickly.
+
+4. Select the check boxes next to the files you want to review.
+
+5. Click **OK**. The selected files are added to the project items list.
 
 ---
 
