@@ -16,7 +16,7 @@ The Event Log tracks RPC execution and records additional information about appl
 To open the Event Log, click the **Event Log** button on the Account toolbar.
 
 <p align=center>
-<img width="1096" height="703" alt="ErrorLog" src="https://github.com/user-attachments/assets/833fade6-1344-4995-acdb-d6056b22a6f3" />
+<img width="651" height="431" alt="EventLog" src="https://github.com/user-attachments/assets/1d009bcd-4f56-4af4-80ec-9c93d53c2ce2" />
 </p>
 
 ## Searching the Log
