@@ -58,8 +58,9 @@ The source toolbar is located at the top-right corner of the window. Most button
 ## Navigating from Source Code
 
 The popup menu allows you to quickly open files, routines, or globals referenced in the source code:
-
-<img alt="Routine popup menu" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/Routine_popup.PNG" />
+<p align=center>
+<img width="558" height="306" alt="Routine_popup" src="https://github.com/user-attachments/assets/8b4e7e59-b1ab-4185-ae03-3e2fc6b91f33" />
+</p>
 
 To open a view for a referenced item, select its name in the source code, right-click to open the popup menu, and select one of the **Find** commands.
 
@@ -70,14 +71,16 @@ To open a view for a referenced item, select its name in the source code, right-
 Start comparing routines by clicking the **Compare** button (located at the right end of the toolbar).
 
 The **Select Data Source** dialog opens to let you choose the account (and routine) to compare against:
-
-<img alt="Select data source dialog" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/SelectDataSource.PNG" />
+<p align=center>
+<img width="553" height="402" alt="SelectDataSource" src="https://github.com/user-attachments/assets/caf461eb-3f33-4b5f-98e3-55e4068dac58" />
+</p>
 
 The source list includes all accounts currently open in the application. It may also include a reference to the *VIVIAN* location.
 
 To select an account, double-click its name (or select the name and click **OK**). Once an account is selected, it will be used to retrieve the routine source code for comparison. To skip the selection dialog and reuse the last selected account, hold **Shift** while clicking the **Compare** button.
-
-<img alt="Compare source view" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/Compare_Source.PNG" />
+<p align=center>
+<img width="1046" height="695" alt="Compare_Source" src="https://github.com/user-attachments/assets/9c4d619d-1c7a-43f0-b363-16e4f2019058" />
+</p>
 
 ---
 
@@ -94,9 +97,9 @@ The Compare window includes:
 The main menu and toolbar provide access to comparison actions and review options. Toolbar buttons are supplied with tooltips.
 
 The source map is aligned to the left side of the comparison grid. It represents the complete routine text and highlights locations where the code differs. The colors used in both the map and the comparison grid can be customized.
-
-<img alt="Compare setup" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/Compare_Setup1.PNG" />
-
+<p align=center>
+<img width="1044" height="694" alt="Compare_Setup1" src="https://github.com/user-attachments/assets/e1af6854-181f-42ca-9826-6815de38c52f" />
+</p>
 ---
 
 [← FMFile View](FMFile-View) | [Home](Home) | [Next: RPC View →](RPC-View)
