@@ -87,8 +87,9 @@ To open the Preferences dialog, click the Preferences button:
 
 To open the Preferences menu, click the black triangle on the Preferences button:
 
-<img alt="Preferences menu" src="https://raw.githubusercontent.com/git-user-a/FMView/main/HELP/Images/PreferencesMenu.PNG" />
-
+<p align=center>
+<img width="157" height="286" alt="PreferencesMenu" src="https://github.com/user-attachments/assets/c2fe7e54-e926-416a-8172-bbcfed76d0ea" />
+</p>
 The menu provides quick access to the most frequently used settings:
 
 - Copy *Access;Verify* codes to the clipboard
@@ -109,12 +110,14 @@ Autosave protects your work by periodically saving the application configuration
 
 1. Open the Preferences dialog.
 2. Click the **Autosave Interval** button:
-
-   <img alt="Autosave interval button" src="https://raw.githubusercontent.com/git-user-a/FMView/main/HELP/Images/AutosaveIntervalButton.PNG" />
+<p align=center>
+<img width="285" height="34" alt="AutosaveIntervalButton" src="https://github.com/user-attachments/assets/cbb22b8a-9c46-4ba4-93a8-fe09a91c00e5" />
+</p>
 
 3. Enter the interval value in minutes and confirm:
-
-   <img alt="Autosave interval dialog" src="https://raw.githubusercontent.com/git-user-a/FMView/main/HELP/Images/AutosaveIntervalDialog.PNG" />
+<p align=center>
+<img width="545" height="113" alt="AutosaveIntervalDialog" src="https://github.com/user-attachments/assets/18bfbded-3963-43fb-92ad-e7eaff773c2e" />
+</p>
 
 The default interval is **30 minutes**.
 
