@@ -64,11 +64,10 @@ If the connection is successful, the toolbar buttons become active:
 ### If the Connection Fails
 
 A warning message is displayed and the toolbar buttons are disabled:
-
-<img alt="Connection failed warning" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/ConnectionFailed.png" />
-
-<img alt="Disabled toolbar buttons" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/ConnectionFailedToolbar.png" />
-
+<p align=center>
+<img width="286" height="223" alt="ConnectionFailed" src="https://github.com/user-attachments/assets/8f7077a7-1a6c-4985-8735-ee5df2f8ae9a" />
+<img width="1140" height="39" alt="ConnectionFailedToolbar" src="https://github.com/user-attachments/assets/44e8d3d0-1ed3-4c2d-8d1a-2ebafb6e9777" />
+</p>
 Click the **Connect** button to review the connection parameters and try again.
 
 ---
