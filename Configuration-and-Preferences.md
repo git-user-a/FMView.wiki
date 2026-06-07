@@ -30,7 +30,7 @@ The configuration file may contain Access/Verify codes stored in encrypted forma
 
 Use the **Enter Master Password** dialog to set the password:
 
-<img alt="Master password dialog" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/MasterPassword.PNG" />
+<img alt="Master password dialog" src="https://raw.githubusercontent.com/git-user-a/FMView/main/HELP/Images/MasterPassword.PNG" />
 
 > ⚠️ **Security Note**
 >
@@ -42,9 +42,9 @@ Use the **Enter Master Password** dialog to set the password:
 
 To open the Preferences dialog, click the Preferences button:
 
-<img alt="Preferences button" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/PreferencesButton.PNG" />
+<img alt="Preferences button" src="https://raw.githubusercontent.com/git-user-a/FMView/main/HELP/Images/PreferencesButton.PNG" />
 
-<img alt="Preferences dialog" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/Preferences.PNG" />
+<img alt="Preferences dialog" src="https://raw.githubusercontent.com/git-user-a/FMView/main/HELP/Images/Preferences.PNG" />
 
 ### Security
 
@@ -82,7 +82,7 @@ To open the Preferences dialog, click the Preferences button:
 
 To open the Preferences menu, click the black triangle on the Preferences button:
 
-<img alt="Preferences menu" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/PreferencesMenu.PNG" />
+<img alt="Preferences menu" src="https://raw.githubusercontent.com/git-user-a/FMView/main/HELP/Images/PreferencesMenu.PNG" />
 
 The menu provides quick access to the most frequently used settings:
 
@@ -105,11 +105,11 @@ Autosave protects your work by periodically saving the application configuration
 1. Open the Preferences dialog.
 2. Click the **Autosave Interval** button:
 
-   <img alt="Autosave interval button" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/AutosaveIntervalButton.PNG" />
+   <img alt="Autosave interval button" src="https://raw.githubusercontent.com/git-user-a/FMView/main/HELP/Images/AutosaveIntervalButton.PNG" />
 
 3. Enter the interval value in minutes and confirm:
 
-   <img alt="Autosave interval dialog" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/AutosaveIntervalDialog.PNG" />
+   <img alt="Autosave interval dialog" src="https://raw.githubusercontent.com/git-user-a/FMView/main/HELP/Images/AutosaveIntervalDialog.PNG" />
 
 The default interval is **30 minutes**.
 
