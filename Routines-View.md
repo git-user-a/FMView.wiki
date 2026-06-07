@@ -29,8 +29,9 @@
 ---
 
 ## Source Toolbar
-
-<img alt="Source toolbar" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/Source_Toolbar.PNG" />
+<p align=center>
+<img width="321" height="22" alt="Source_Toolbar" src="https://github.com/user-attachments/assets/fc9cfbed-00b3-4103-a39c-19a346e86fff" />
+</p>
 
 The source toolbar is located at the top-right corner of the window. Most buttons act as toggles that enable or disable specific editor features. Buttons (from left to right):
 
