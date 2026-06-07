@@ -3,6 +3,9 @@
 [← Home](Home)
 
 ---
+<p align=center>
+<img width="1141" height="42" alt="AccountToolBar" src="https://github.com/user-attachments/assets/1e4f0c6c-b134-431f-a77d-bf4a91cb6ee8" />
+</p>
 
 The Event Log tracks RPC execution and records additional information about application activity. For each RPC call, the log records:
 
@@ -12,7 +15,9 @@ The Event Log tracks RPC execution and records additional information about appl
 
 To open the Event Log, click the **Event Log** button on the Account toolbar.
 
-<img alt="Event log" src="https://raw.githubusercontent.com/git-user-a/FMView/main/Images/RPC_Log.PNG" />
+<p align=center>
+<img width="1096" height="703" alt="ErrorLog" src="https://github.com/user-attachments/assets/833fade6-1344-4995-acdb-d6056b22a6f3" />
+</p>
 
 ## Searching the Log
 
